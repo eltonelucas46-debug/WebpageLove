@@ -1,0 +1,280 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Devinnah ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    text-align: center;
+    background: url('her-photo.jpg') no-repeat center center/cover;
+    overflow-x: hidden;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.65);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    animation: fadeIn 2s;
+}
+
+.question {
+    margin: 15px 0;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: pink;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 30px;
+    font-size: 1.4em;
+}
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+    0% {transform: translateY(0);}
+    100% {transform: translateY(-100vh);}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="overlay">
+
+<h1>Welcome My Love, Devinnah ❤️</h1>
+<p>From <b>Eltone</b> 💖</p>
+
+<form id="quizForm">
+
+<!-- QUESTIONS -->
+<div class="question">1. What is my favorite football club?
+<br><input type="radio" name="q1" value="1"> Manchester United
+<br><input type="radio" name="q1" value="0"> Chelsea
+<br><input type="radio" name="q1" value="0"> Arsenal
+<br><input type="radio" name="q1" value="0"> Barcelona</div>
+
+<div class="question">2. What do I enjoy watching most?
+<br><input type="radio" name="q2" value="1"> Football and movies
+<br><input type="radio" name="q2" value="0"> Cartoons
+<br><input type="radio" name="q2" value="0"> News
+<br><input type="radio" name="q2" value="0"> Nothing</div>
+
+<div class="question">3. What kind of person am I?
+<br><input type="radio" name="q3" value="1"> Caring and loving
+<br><input type="radio" name="q3" value="0"> Cold
+<br><input type="radio" name="q3" value="0"> Confusing
+<br><input type="radio" name="q3" value="0"> Serious always</div>
+
+<div class="question">4. What do I value most?
+<br><input type="radio" name="q4" value="1"> Love and loyalty
+<br><input type="radio" name="q4" value="0"> Money
+<br><input type="radio" name="q4" value="0"> Fame
+<br><input type="radio" name="q4" value="0"> Power</div>
+
+<div class="question">5. What makes me happiest?
+<br><input type="radio" name="q5" value="1"> Being with you
+<br><input type="radio" name="q5" value="0"> Being alone
+<br><input type="radio" name="q5" value="0"> Sleeping
+<br><input type="radio" name="q5" value="0"> Gaming</div>
+
+<div class="question">6. What do I feel when I think about you?
+<br><input type="radio" name="q6" value="1"> Deep love ❤️
+<br><input type="radio" name="q6" value="0"> Nothing
+<br><input type="radio" name="q6" value="0"> Confusion
+<br><input type="radio" name="q6" value="0"> Stress</div>
+
+<div class="question">7. What do I miss most about you?
+<br><input type="radio" name="q7" value="1"> Your presence and closeness
+<br><input type="radio" name="q7" value="0"> Your phone
+<br><input type="radio" name="q7" value="0"> Your clothes
+<br><input type="radio" name="q7" value="0"> Nothing</div>
+
+<div class="question">8. What do I love most about you?
+<br><input type="radio" name="q8" value="1"> Your tirries ❤️
+<br><input type="radio" name="q8" value="0"> Your shoes
+<br><input type="radio" name="q8" value="0"> Your phone
+<br><input type="radio" name="q8" value="0"> Nothing</div>
+
+<div class="question">9. What future do I dream of?
+<br><input type="radio" name="q9" value="1"> A happy life with you
+<br><input type="radio" name="q9" value="0"> Being rich
+<br><input type="radio" name="q9" value="0"> Living alone
+<br><input type="radio" name="q9" value="0"> Traveling alone</div>
+
+<div class="question">10. What do I always want from you?
+<br><input type="radio" name="q10" value="1"> Love and affection
+<br><input type="radio" name="q10" value="0"> Money
+<br><input type="radio" name="q10" value="0"> Nothing
+<br><input type="radio" name="q10" value="0"> Silence</div>
+
+<div class="question">11. What kind of partner am I?
+<br><input type="radio" name="q11" value="1"> Loyal
+<br><input type="radio" name="q11" value="0"> Untrustworthy
+<br><input type="radio" name="q11" value="0"> Confusing
+<br><input type="radio" name="q11" value="0"> Distant</div>
+
+<div class="question">12. What do I think about when I’m alone?
+<br><input type="radio" name="q12" value="1"> You
+<br><input type="radio" name="q12" value="0"> Nothing
+<br><input type="radio" name="q12" value="0"> Food
+<br><input type="radio" name="q12" value="0"> Games</div>
+
+<div class="question">13. What do I feel when you are far away?
+<br><input type="radio" name="q13" value="1"> I miss you deeply
+<br><input type="radio" name="q13" value="0"> I feel nothing
+<br><input type="radio" name="q13" value="0"> I feel free
+<br><input type="radio" name="q13" value="0"> I forget you</div>
+
+<div class="question">14. What do I want to do when I see you again?
+<br><input type="radio" name="q14" value="1"> Hold you close
+<br><input type="radio" name="q14" value="0"> Ignore you
+<br><input type="radio" name="q14" value="0"> Walk away
+<br><input type="radio" name="q14" value="0"> Say nothing</div>
+
+<div class="question">15. What is my biggest wish?
+<br><input type="radio" name="q15" value="1"> To be happy with you
+<br><input type="radio" name="q15" value="0"> To be alone
+<br><input type="radio" name="q15" value="0"> To be rich
+<br><input type="radio" name="q15" value="0"> To travel alone</div>
+
+<div class="question">16. What do I believe in most?
+<br><input type="radio" name="q16" value="1"> True love
+<br><input type="radio" name="q16" value="0"> Luck
+<br><input type="radio" name="q16" value="0"> Money
+<br><input type="radio" name="q16" value="0"> Nothing</div>
+
+<div class="question">17. What do I feel when you smile?
+<br><input type="radio" name="q17" value="1"> Pure happiness
+<br><input type="radio" name="q17" value="0"> Nothing
+<br><input type="radio" name="q17" value="0"> Jealousy
+<br><input type="radio" name="q17" value="0"> Confusion</div>
+
+<div class="question">18. What would I choose over everything?
+<br><input type="radio" name="q18" value="1"> You ❤️
+<br><input type="radio" name="q18" value="0"> Money
+<br><input type="radio" name="q18" value="0"> Fame
+<br><input type="radio" name="q18" value="0"> Freedom</div>
+
+<div class="question">19. What do I want you to always know?
+<br><input type="radio" name="q19" value="1"> I love you endlessly
+<br><input type="radio" name="q19" value="0"> Nothing
+<br><input type="radio" name="q19" value="0"> That I’m busy
+<br><input type="radio" name="q19" value="0"> That I don’t care</div>
+
+<div class="question">20. Who am I to you?
+<br><input type="radio" name="q20" value="1"> Your love ❤️
+<br><input type="radio" name="q20" value="0"> Just someone
+<br><input type="radio" name="q20" value="0"> A friend
+<br><input type="radio" name="q20" value="0"> Nobody</div>
+
+<br>
+<button type="button" onclick="checkScore()">Submit 💌</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+// floating hearts
+setInterval(() => {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+}, 300);
+
+// quiz logic
+function checkScore() {
+    let score = 0;
+    let form = document.forms["quizForm"];
+
+    for (let i = 1; i <= 20; i++) {
+        let q = form["q" + i];
+        for (let j = 0; j < q.length; j++) {
+            if (q[j].checked && q[j].value == "1") {
+                score++;
+            }
+        }
+    }
+
+    let message = "";
+
+    if (score >= 15) {
+        typeWriter("💖 You truly know me... I love you endlessly Devinnah ❤️");
+        launchHearts();
+    } 
+    else if (score >= 10) {
+        message = "💕 You know me well… but I’ll teach you more 😉❤️";
+        document.getElementById("result").innerHTML = "Score: " + score + "/20<br>" + message;
+    } 
+    else {
+        message = "😄 Haha… seems I need more time with you ❤️";
+        document.getElementById("result").innerHTML = "Score: " + score + "/20<br>" + message;
+    }
+}
+
+// typing effect
+function typeWriter(text) {
+    let i = 0;
+    let result = document.getElementById("result");
+    result.innerHTML = "";
+
+    function typing() {
+        if (i < text.length) {
+            result.innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typing, 40);
+        }
+    }
+    typing();
+}
+
+// extra hearts celebration
+function launchHearts() {
+    for(let i=0;i<30;i++){
+        let heart = document.createElement("div");
+        heart.innerHTML = "💖";
+        heart.className = "heart";
+        heart.style.left = Math.random()*100+"vw";
+        document.body.appendChild(heart);
+        setTimeout(()=>heart.remove(),4000);
+    }
+}
+</script>
+
+</body>
+</html>
